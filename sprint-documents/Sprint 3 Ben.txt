@@ -1,0 +1,20 @@
+Ben Bricker
+
+Sprint 3
+
+Ticket Detail View
+
+User Story
+
+As a help desk user, I want to view a specific ticket and its related comments and tasks so that I can fully understand the issue, track discussion, and review work being done to resolve it.
+
+Acceptance Criteria
+User can navigate to /ticket/{ticketId}.
+System reads the ticket ID from the URL.
+System displays the selected ticket’s title and details.
+System displays links to comments related to the ticket.
+System displays links to tasks related to the ticket.
+System only shows comments and tasks for that ticket.
+If the ticket ID is invalid, system shows a friendly error message.
+Verify that the logged in user has access to the application
+Do not display links to comments that the user dose not have access to. 

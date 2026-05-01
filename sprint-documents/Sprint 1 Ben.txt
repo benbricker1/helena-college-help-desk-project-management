@@ -1,0 +1,39 @@
+Ben Bricker
+Project Management
+Sprint 1
+
+Create Help Desk ticket
+
+---------------------------------
+
+System Overview
+
+The help desk ticketing system allows users to submit and track technical support requests. Users create tickets by providing a title, description of the issue, priority level, and contact information. The system automatically generates a unique ticket ID, records the time the ticket was created, and sets the ticket status to Open.
+
+Technicians can retrieve tickets using the ticket ID to view details and manage support requests. This system helps organize support issues, prioritize urgent problems, and improve communication between users and IT staff.
+
+---------------------------------
+
+User Story 1 – Create Ticket
+
+	-As an app user, I want to submit a help desk ticket describing my issue, So that IT staff can help resolve my problem
+
+
+User Story 2 – Prioritize Issues
+
+	-As a help desk technician, I want tickets to include a priority level, So that urgent issues can be handled first
+
+---------------------------------
+Acceptance Criteria 
+1. Create Ticket.
+2. New field in ticket for priority (High, Mid, Low)
+3. The technician must be active and in there application role in that application.
+4. The application should be active.
+5. The application users id should be noted on the ticket. (fake the user id for now)
+6. Status of the ticket should be open.
+7. Be sure to include title, description of ticket.
+8. They should chose the default visibility for comments (All, Team(management, faculty and technician))
+
+
+
+ 

@@ -1,0 +1,21 @@
+Sprint 2 
+
+View list of open Help Desk Tickets
+
+User Story 
+
+As a user,
+I want to view a list of open tickets for a specific application so that I can quickly identify active issues for that application and navigate to ticket details.
+
+As a user, 
+I want to see each ticket’s title and a link to its details so that I can easily choose which ticket to review.
+
+Acceptance Criteria
+
+1. User can navigate to /ticket/app/{applicationId}.
+2. System reads the application ID from the URL.
+3. System displays only open tickets for that application.
+4. Each ticket shows its title.
+5. Each ticket includes a link to its detail page.
+6. If no open tickets exist, system shows a empty-state message.
+7. If the application ID is invalid, system shows error message.

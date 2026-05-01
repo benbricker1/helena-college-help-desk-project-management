@@ -1,0 +1,19 @@
+Sprint 4
+
+Ticket Status Update
+
+User Story
+
+As a help desk user, I want to change the status of a specific ticket while viewing its related comments and tasks so that I can keep the ticket updated based on current progress and context.
+
+Acceptance Criteria
+User can navigate to /ticket/{ticketId}/editstatus.
+System reads the ticket ID from the URL.
+System displays the selected ticket’s title, details, and current status.
+System allows the user to change the ticket status to a valid value: Open, Closed, Canceled. 
+System saves the new ticket status.
+System displays links to comments related to the ticket.
+System displays links to tasks related to the ticket.
+System only shows comments and tasks for that ticket.
+If the ticket ID is invalid, system shows an error message.
+If the status is not changing do data base operation should happen.

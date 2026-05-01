@@ -1,0 +1,18 @@
+```gitignore
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary Office files
+~$*.docx
+~$*.xlsx
+~$*.pptx
+
+# Backup files
+*.bak
+*.tmp
+
+# Visual Studio / IDE files
+.vs/
+.idea/
+.vscode/
